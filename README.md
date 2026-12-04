@@ -6,7 +6,7 @@ A Python tool that finds the optimal factory location in Satisfactory by minimiz
 
 ```bash
 pip install -r requirements.txt
-python geometric_median.py
+python optimum.py
 ```
 
 Enter ore node coordinates as `(x,y)` and press Enter on an empty line to calculate the factory location.
